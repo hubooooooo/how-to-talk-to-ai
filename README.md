@@ -1,13 +1,15 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="如何和 AI 进行有效对话：40 分钟零基础实操课" width="100%">
+<a href="https://www.douyin.com/video/7723292094235692339"><img src="assets/banner.jpg" alt="如何和 AI 进行有效对话：40 分钟零基础实操课" width="100%"></a>
 
-**40 分钟零基础实操课 · 12 条直给法则 + 实战拆解 + 可复制提示词卡**
+**40 分钟零基础实操课 · 附课程讲解视频、23 页交互课件、完整讲义与可复制提示词卡**
 
+[![课程视频](https://img.shields.io/badge/%E8%AF%BE%E7%A8%8B%E8%A7%86%E9%A2%91-%E6%8A%96%E9%9F%B3%E8%A7%82%E7%9C%8B-111111?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.douyin.com/video/7723292094235692339)
 [![课件](https://img.shields.io/badge/%E8%AF%BE%E4%BB%B6-HTML%20%C2%B7%2023%20%E9%A1%B5-2ea44f?style=for-the-badge&logo=html5&logoColor=white)](课件/如何和AI对话_40分钟课程课件.html)
-[![课程讲义](https://img.shields.io/badge/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89-12%20%E6%9D%A1%E6%B3%95%E5%88%99-111111?style=for-the-badge&logo=markdown&logoColor=white)](课程内容.md)
+[![课程讲义](https://img.shields.io/badge/%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89-12%20%E6%9D%A1%E6%B3%95%E5%88%99-555555?style=for-the-badge&logo=markdown&logoColor=white)](课程内容.md)
 [![提示词卡](https://img.shields.io/badge/%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%8D%A1-8%2B15%20%E6%9D%A1%E5%8F%AF%E5%A4%8D%E5%88%B6-0066ff?style=for-the-badge)](参考资料/可复制提示词卡.md)
 
+[▶️ 看视频](https://www.douyin.com/video/7723292094235692339) &nbsp;·&nbsp;
 [🖥️ 下载课件](#-怎么使用) &nbsp;·&nbsp;
 [📝 课程讲义](课程内容.md) &nbsp;·&nbsp;
 [📋 可复制提示词卡](参考资料/可复制提示词卡.md) &nbsp;·&nbsp;
@@ -93,6 +95,8 @@
 
 ## 🚀 怎么使用
 
+**看视频**：课程讲解视频发布在抖音，[点这里观看](https://www.douyin.com/video/7723292094235692339)。
+
 **边看视频边用课件复盘 / 实操**：
 
 1. 打开 [`课件/如何和AI对话_40分钟课程课件.html`](课件/如何和AI对话_40分钟课程课件.html)，点击右上角的 **Download raw file（下载）** 按钮保存到本地（GitHub 不能直接渲染 HTML 页面）。
@@ -138,5 +142,5 @@
 ---
 
 <div align="center">
-<sub>如果这节课对你有帮助，欢迎点个 ⭐ Star 收藏备用。</sub>
+<sub>如果这节课对你有帮助，欢迎点个 ⭐ Star 收藏备用，也欢迎在抖音留言交流。</sub>
 </div>
